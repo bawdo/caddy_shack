@@ -17,6 +17,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   and left out of "all", matching the Dependabot cooldown. An upgrade tidies,
   builds and tests, and is left uncommitted.
 
+### Security
+
+- Updated golang.org/x/net to v0.65.0 for GO-2026-7051 (CVE-2026-97044),
+  excessive CPU use in IDNA processing, which issuing a certificate could
+  reach. The update also covers GO-2026-7052 (CVE-2026-97047), in code
+  caddy_shack does not call.
+- Updated golang.org/x/crypto to v0.61.0, which has the fix for GO-2026-5932,
+  and removed the accepted finding for it from osv-scanner.toml.
+
 ## [0.2.3] - 2026-11-01
 
 ### Changed
